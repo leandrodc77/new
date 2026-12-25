@@ -1,0 +1,12 @@
+# Máquina de Reels: licença pessoal, proibido publicar em repositórios
+.claude/skills/maquina-de-reels/
+.claude/agents/animador.md
+.claude/agents/capista.md
+.claude/agents/diretor.md
+.claude/agents/revisor.md
+.claude/agents/transcritor.md
+maquina-de-reels*.zip
+*-maquina-de-reels.zip
+
+# Gravações e vídeos editados
+Reels/
