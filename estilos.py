@@ -174,6 +174,7 @@ VIDEOS = [
     (14, "anestesista-de-itabira", "pastel", "imagens-de-epoca"),
     (15, "onze-canceres", "verde", "colagem"),
     (16, "bronquiolite-quem-paga", "bonina", "realista"),
+    (17, "whatsapp-responder", "azul", "realista"),
 ]
 
 

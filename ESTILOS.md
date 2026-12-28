@@ -44,7 +44,8 @@ Medicina Legalis
     ├── 13. mascara-ombredanne: pastel + imagens-de-epoca
     ├── 14. anestesista-de-itabira: pastel + imagens-de-epoca
     ├── 15. onze-canceres: verde + colagem
-    └── 16. bronquiolite-quem-paga: bonina + realista
+    ├── 16. bronquiolite-quem-paga: bonina + realista
+    └── 17. whatsapp-responder: azul + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -152,6 +153,7 @@ Medicina Legalis
 | 14 | anestesista-de-itabira | pastel | imagens-de-epoca |
 | 15 | onze-canceres | verde | colagem |
 | 16 | bronquiolite-quem-paga | bonina | realista |
+| 17 | whatsapp-responder | azul | realista |
 
 ## Como escolher o estilo de um vídeo novo
 
