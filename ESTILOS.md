@@ -45,7 +45,8 @@ Medicina Legalis
     ├── 14. anestesista-de-itabira: pastel + imagens-de-epoca
     ├── 15. onze-canceres: verde + colagem
     ├── 16. bronquiolite-quem-paga: bonina + realista
-    └── 17. whatsapp-responder: azul + realista
+    ├── 17. whatsapp-responder: azul + realista
+    └── 18. quanto-vale-um-olho: pastel + imagens-de-epoca
 ```
 
 ## Raiz: o que nunca muda
@@ -154,6 +155,7 @@ Medicina Legalis
 | 15 | onze-canceres | verde | colagem |
 | 16 | bronquiolite-quem-paga | bonina | realista |
 | 17 | whatsapp-responder | azul | realista |
+| 18 | quanto-vale-um-olho | pastel | imagens-de-epoca |
 
 ## Como escolher o estilo de um vídeo novo
 

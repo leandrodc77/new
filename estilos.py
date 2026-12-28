@@ -175,6 +175,7 @@ VIDEOS = [
     (15, "onze-canceres", "verde", "colagem"),
     (16, "bronquiolite-quem-paga", "bonina", "realista"),
     (17, "whatsapp-responder", "azul", "realista"),
+    (18, "quanto-vale-um-olho", "pastel", "imagens-de-epoca"),
 ]
 
 
