@@ -25,6 +25,7 @@ Medicina Legalis
 ├── ILUSTRAÇÃO: o visual
 │   ├── grafico: dados e conceitos, quando não há imagem que ajude
 │   ├── tracos-finos: histórias antigas, sem imagens da época
+│   ├── historico: histórias com fotografias reais e datas para seguir
 │   ├── imagens-de-epoca: histórias com fotos, gravuras ou documentos reais
 │   ├── colagem: estudos e notícias, em tom lúdico
 │   └── realista: temas que tocam pessoas: pacientes, famílias, decisões de saúde
@@ -46,7 +47,8 @@ Medicina Legalis
     ├── 15. onze-canceres: verde + colagem
     ├── 16. bronquiolite-quem-paga: bonina + realista
     ├── 17. whatsapp-responder: azul + realista
-    └── 18. quanto-vale-um-olho: pastel + imagens-de-epoca
+    ├── 18. quanto-vale-um-olho: pastel + imagens-de-epoca
+    └── 19. menina-de-lassance: pastel + historico
 ```
 
 ## Raiz: o que nunca muda
@@ -105,6 +107,18 @@ Medicina Legalis
 - Papel envelhecido e documentos de época.
 - **Capa:** Fundo limpo, título e um único objeto ligado ao tema.
 
+### Histórico (`historico`)
+
+**Quando usar:** Histórias com fotografias reais e datas para seguir.
+
+- Fotografias de época inteiras, numa linha do tempo com o ano em destaque.
+- Visual realista e limpo: fundo liso em degradê, sem textura de papel.
+- Nada caricaturado e nada com cara de recorte de papel.
+- Mesma tonalidade em todas as fotos, zoom lento e legenda curta ao lado de um fio dourado.
+- Dizer quem está na foto; se não houver foto da pessoa, dizer isso na tela.
+- Dar o crédito da imagem.
+- **Capa:** A imagem histórica principal, com o título.
+
 ### Imagens de época (`imagens-de-epoca`)
 
 **Quando usar:** Histórias com fotos, gravuras ou documentos reais.
@@ -156,6 +170,7 @@ Medicina Legalis
 | 16 | bronquiolite-quem-paga | bonina | realista |
 | 17 | whatsapp-responder | azul | realista |
 | 18 | quanto-vale-um-olho | pastel | imagens-de-epoca |
+| 19 | menina-de-lassance | pastel | historico |
 
 ## Como escolher o estilo de um vídeo novo
 

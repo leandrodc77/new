@@ -121,6 +121,19 @@ ILUSTRACOES = {
         ],
         "capa": "Fundo limpo, título e um único objeto ligado ao tema.",
     },
+    "historico": {
+        "nome": "Histórico",
+        "quando": "Histórias com fotografias reais e datas para seguir",
+        "regras": [
+            "Fotografias de época inteiras, numa linha do tempo com o ano em destaque.",
+            "Visual realista e limpo: fundo liso em degradê, sem textura de papel.",
+            "Nada caricaturado e nada com cara de recorte de papel.",
+            "Mesma tonalidade em todas as fotos, zoom lento e legenda curta ao lado de um fio dourado.",
+            "Dizer quem está na foto; se não houver foto da pessoa, dizer isso na tela.",
+            "Dar o crédito da imagem.",
+        ],
+        "capa": "A imagem histórica principal, com o título.",
+    },
     "imagens-de-epoca": {
         "nome": "Imagens de época",
         "quando": "Histórias com fotos, gravuras ou documentos reais",
@@ -176,6 +189,7 @@ VIDEOS = [
     (16, "bronquiolite-quem-paga", "bonina", "realista"),
     (17, "whatsapp-responder", "azul", "realista"),
     (18, "quanto-vale-um-olho", "pastel", "imagens-de-epoca"),
+    (19, "menina-de-lassance", "pastel", "historico"),
 ]
 
 
