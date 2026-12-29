@@ -49,7 +49,8 @@ Medicina Legalis
     ├── 17. whatsapp-responder: azul + realista
     ├── 18. quanto-vale-um-olho: pastel + imagens-de-epoca
     ├── 19. menina-de-lassance: pastel + historico
-    └── 20. fotos-que-faltaram: azul + realista
+    ├── 20. fotos-que-faltaram: azul + realista
+    └── 21. vespera-da-singularidade: verde + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -173,6 +174,7 @@ Medicina Legalis
 | 18 | quanto-vale-um-olho | pastel | imagens-de-epoca |
 | 19 | menina-de-lassance | pastel | historico |
 | 20 | fotos-que-faltaram | azul | realista |
+| 21 | vespera-da-singularidade | verde | realista |
 
 ## Como escolher o estilo de um vídeo novo
 
