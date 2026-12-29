@@ -48,7 +48,8 @@ Medicina Legalis
     ├── 16. bronquiolite-quem-paga: bonina + realista
     ├── 17. whatsapp-responder: azul + realista
     ├── 18. quanto-vale-um-olho: pastel + imagens-de-epoca
-    └── 19. menina-de-lassance: pastel + historico
+    ├── 19. menina-de-lassance: pastel + historico
+    └── 20. fotos-que-faltaram: azul + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -171,6 +172,7 @@ Medicina Legalis
 | 17 | whatsapp-responder | azul | realista |
 | 18 | quanto-vale-um-olho | pastel | imagens-de-epoca |
 | 19 | menina-de-lassance | pastel | historico |
+| 20 | fotos-que-faltaram | azul | realista |
 
 ## Como escolher o estilo de um vídeo novo
 
