@@ -192,7 +192,7 @@ VIDEOS = [
     (19, "menina-de-lassance", "pastel", "historico"),
     (20, "fotos-que-faltaram", "azul", "realista"),
     (21, "vespera-da-singularidade", "verde", "realista"),
-    (22, "exame-complementar", "bonina", "realista"),
+    (22, "exame-complementar", "verde", "realista"),
 ]
 
 
