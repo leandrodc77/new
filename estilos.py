@@ -195,6 +195,7 @@ VIDEOS = [
     (22, "exame-complementar", "verde", "realista"),
     (23, "operar-ou-nao", "verde", "realista"),
     (24, "dose-do-exercicio", "bonina", "realista"),
+    (25, "sete-horas-sem-pulso", "azul", "realista"),
 ]
 
 

@@ -53,7 +53,8 @@ Medicina Legalis
     ├── 21. vespera-da-singularidade: verde + realista
     ├── 22. exame-complementar: verde + realista
     ├── 23. operar-ou-nao: verde + realista
-    └── 24. dose-do-exercicio: bonina + realista
+    ├── 24. dose-do-exercicio: bonina + realista
+    └── 25. sete-horas-sem-pulso: azul + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -181,6 +182,7 @@ Medicina Legalis
 | 22 | exame-complementar | verde | realista |
 | 23 | operar-ou-nao | verde | realista |
 | 24 | dose-do-exercicio | bonina | realista |
+| 25 | sete-horas-sem-pulso | azul | realista |
 
 ## Como escolher o estilo de um vídeo novo
 
