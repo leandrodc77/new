@@ -193,6 +193,7 @@ VIDEOS = [
     (20, "fotos-que-faltaram", "azul", "realista"),
     (21, "vespera-da-singularidade", "verde", "realista"),
     (22, "exame-complementar", "verde", "realista"),
+    (23, "operar-ou-nao", "verde", "realista"),
 ]
 
 

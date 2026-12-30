@@ -51,7 +51,8 @@ Medicina Legalis
     ├── 19. menina-de-lassance: pastel + historico
     ├── 20. fotos-que-faltaram: azul + realista
     ├── 21. vespera-da-singularidade: verde + realista
-    └── 22. exame-complementar: verde + realista
+    ├── 22. exame-complementar: verde + realista
+    └── 23. operar-ou-nao: verde + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -177,6 +178,7 @@ Medicina Legalis
 | 20 | fotos-que-faltaram | azul | realista |
 | 21 | vespera-da-singularidade | verde | realista |
 | 22 | exame-complementar | verde | realista |
+| 23 | operar-ou-nao | verde | realista |
 
 ## Como escolher o estilo de um vídeo novo
 
