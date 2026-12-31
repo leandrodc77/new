@@ -56,7 +56,8 @@ Medicina Legalis
     ├── 24. dose-do-exercicio: bonina + realista
     ├── 25. sete-horas-sem-pulso: azul + realista
     ├── 26. colonoscopia-normal: verde + realista
-    └── 27. primeira-voz-do-ano: bonina + realista
+    ├── 27. primeira-voz-do-ano: bonina + realista
+    └── 28. o-que-tem-na-caneta: verde + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -187,6 +188,7 @@ Medicina Legalis
 | 25 | sete-horas-sem-pulso | azul | realista |
 | 26 | colonoscopia-normal | verde | realista |
 | 27 | primeira-voz-do-ano | bonina | realista |
+| 28 | o-que-tem-na-caneta | verde | realista |
 
 ## Como escolher o estilo de um vídeo novo
 

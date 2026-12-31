@@ -198,6 +198,7 @@ VIDEOS = [
     (25, "sete-horas-sem-pulso", "azul", "realista"),
     (26, "colonoscopia-normal", "verde", "realista"),
     (27, "primeira-voz-do-ano", "bonina", "realista"),
+    (28, "o-que-tem-na-caneta", "verde", "realista"),
 ]
 
 
