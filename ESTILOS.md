@@ -55,7 +55,8 @@ Medicina Legalis
     ├── 23. operar-ou-nao: verde + realista
     ├── 24. dose-do-exercicio: bonina + realista
     ├── 25. sete-horas-sem-pulso: azul + realista
-    └── 26. colonoscopia-normal: verde + realista
+    ├── 26. colonoscopia-normal: verde + realista
+    └── 27. primeira-voz-do-ano: bonina + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -185,6 +186,7 @@ Medicina Legalis
 | 24 | dose-do-exercicio | bonina | realista |
 | 25 | sete-horas-sem-pulso | azul | realista |
 | 26 | colonoscopia-normal | verde | realista |
+| 27 | primeira-voz-do-ano | bonina | realista |
 
 ## Como escolher o estilo de um vídeo novo
 
