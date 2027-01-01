@@ -58,7 +58,8 @@ Medicina Legalis
     ├── 26. colonoscopia-normal: verde + realista
     ├── 27. primeira-voz-do-ano: bonina + realista
     ├── 28. o-que-tem-na-caneta: verde + realista
-    └── 29. licenca-paternidade: azul + realista
+    ├── 29. licenca-paternidade: azul + realista
+    └── 30. auxilio-negado: bonina + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -191,6 +192,7 @@ Medicina Legalis
 | 27 | primeira-voz-do-ano | bonina | realista |
 | 28 | o-que-tem-na-caneta | verde | realista |
 | 29 | licenca-paternidade | azul | realista |
+| 30 | auxilio-negado | bonina | realista |
 
 ## Como escolher o estilo de um vídeo novo
 
