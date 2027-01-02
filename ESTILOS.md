@@ -62,7 +62,8 @@ Medicina Legalis
     ├── 30. auxilio-negado: bonina + realista
     ├── 31. rolo-de-papel: pastel + historico
     ├── 32. duas-pericias: azul + realista
-    └── 33. lapide-dos-oculos: pastel + historico
+    ├── 33. lapide-dos-oculos: pastel + historico
+    └── 34. receita-para-todos: verde + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -199,6 +200,7 @@ Medicina Legalis
 | 31 | rolo-de-papel | pastel | historico |
 | 32 | duas-pericias | azul | realista |
 | 33 | lapide-dos-oculos | pastel | historico |
+| 34 | receita-para-todos | verde | realista |
 
 ## Como escolher o estilo de um vídeo novo
 

@@ -204,6 +204,7 @@ VIDEOS = [
     (31, "rolo-de-papel", "pastel", "historico"),
     (32, "duas-pericias", "azul", "realista"),
     (33, "lapide-dos-oculos", "pastel", "historico"),
+    (34, "receita-para-todos", "verde", "realista"),
 ]
 
 
