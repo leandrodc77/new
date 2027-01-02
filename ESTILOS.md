@@ -60,7 +60,8 @@ Medicina Legalis
     ├── 28. o-que-tem-na-caneta: verde + realista
     ├── 29. licenca-paternidade: azul + realista
     ├── 30. auxilio-negado: bonina + realista
-    └── 31. rolo-de-papel: pastel + historico
+    ├── 31. rolo-de-papel: pastel + historico
+    └── 32. duas-pericias: azul + realista
 ```
 
 ## Raiz: o que nunca muda
@@ -195,6 +196,7 @@ Medicina Legalis
 | 29 | licenca-paternidade | azul | realista |
 | 30 | auxilio-negado | bonina | realista |
 | 31 | rolo-de-papel | pastel | historico |
+| 32 | duas-pericias | azul | realista |
 
 ## Como escolher o estilo de um vídeo novo
 

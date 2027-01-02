@@ -202,6 +202,7 @@ VIDEOS = [
     (29, "licenca-paternidade", "azul", "realista"),
     (30, "auxilio-negado", "bonina", "realista"),
     (31, "rolo-de-papel", "pastel", "historico"),
+    (32, "duas-pericias", "azul", "realista"),
 ]
 
 
