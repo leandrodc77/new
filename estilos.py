@@ -100,6 +100,17 @@ CORES = {
         "dourado": "#C9A45C",
         "dourado_claro": "#EBCB8B",
     },
+    "pardo": {
+        "nome": "Papel pardo",
+        "tema": "",
+        "sugestao": "Histórias de crime, investigação e tribunal",
+        "fundo": "#C49C72",
+        "fundo_css": "#C49C72",
+        "nota": "textura de papel pardo; texto escuro e destaque em vermelho-tijolo (#861C10)",
+        "texto": "#26180C",
+        "dourado": "#70470F",
+        "dourado_claro": "#70470F",
+    },
 }
 
 # ---------------------------------------------------------------- ILUSTRAÇÕES
@@ -133,6 +144,19 @@ ILUSTRACOES = {
             "Dar o crédito da imagem.",
         ],
         "capa": "A imagem histórica principal, com o título.",
+    },
+    "gravura": {
+        "nome": "Gravura de época",
+        "quando": "Histórias sem fotos livres, ou em que não convém mostrar as pessoas reais",
+        "regras": [
+            "Desenhos a bico de pena em sépia, com poucos toques de cor, direto sobre o papel.",
+            "As bordas do desenho se fundem no papel: sem moldura e sem recorte.",
+            "O desenho aparece como tinta se espalhando, com zoom lento.",
+            "Conferir se a idade e a época das pessoas batem com a história.",
+            "Não mostrar a cena do crime nem as vítimas.",
+            "Avisar na tela que a ilustração foi gerada por IA.",
+        ],
+        "capa": "O desenho mais forte da história, com o título por cima.",
     },
     "imagens-de-epoca": {
         "nome": "Imagens de época",
@@ -205,6 +229,7 @@ VIDEOS = [
     (32, "duas-pericias", "azul", "realista"),
     (33, "lapide-dos-oculos", "pastel", "historico"),
     (34, "receita-para-todos", "verde", "realista"),
+    (35, "ele-confessou", "pardo", "gravura"),
 ]
 
 

@@ -21,11 +21,13 @@ Medicina Legalis
 │   ├── pastel: História da medicina
 │   ├── verde: Medicina mesmo: clínica, exames e tratamentos
 │   ├── azul: a definir (sugestão: Justiça, perícia e leis)
-│   └── bonina: a definir (sugestão: Saúde e sociedade: planos de saúde, políticas e a relação com o paciente)
+│   ├── bonina: a definir (sugestão: Saúde e sociedade: planos de saúde, políticas e a relação com o paciente)
+│   └── pardo: a definir (sugestão: Histórias de crime, investigação e tribunal)
 ├── ILUSTRAÇÃO: o visual
 │   ├── grafico: dados e conceitos, quando não há imagem que ajude
 │   ├── tracos-finos: histórias antigas, sem imagens da época
 │   ├── historico: histórias com fotografias reais e datas para seguir
+│   ├── gravura: histórias sem fotos livres, ou em que não convém mostrar as pessoas reais
 │   ├── imagens-de-epoca: histórias com fotos, gravuras ou documentos reais
 │   ├── colagem: estudos e notícias, em tom lúdico
 │   └── realista: temas que tocam pessoas: pacientes, famílias, decisões de saúde
@@ -63,7 +65,8 @@ Medicina Legalis
     ├── 31. rolo-de-papel: pastel + historico
     ├── 32. duas-pericias: azul + realista
     ├── 33. lapide-dos-oculos: pastel + historico
-    └── 34. receita-para-todos: verde + realista
+    ├── 34. receita-para-todos: verde + realista
+    └── 35. ele-confessou: pardo + gravura
 ```
 
 ## Raiz: o que nunca muda
@@ -104,6 +107,7 @@ Medicina Legalis
 | **Verde médico** (`verde`) | Medicina mesmo: clínica, exames e tratamentos | `#125C4E` | `#F7F1E3` | `#E9CC8E` |
 | **Azul-marinho** (`azul`) | a definir (sugestão: Justiça, perícia e leis) | `#1F2A4D` | `#F5F0E6` | `#E3CB98` |
 | **Bonina** (`bonina`) | a definir (sugestão: Saúde e sociedade: planos de saúde, políticas e a relação com o paciente) | `#85184F` | `#FBF4E8` | `#EBCB8B` |
+| **Papel pardo** (`pardo`) | a definir (sugestão: Histórias de crime, investigação e tribunal) | `#C49C72` | `#26180C` | `#70470F` |
 
 ## Ilustração: o visual
 
@@ -133,6 +137,18 @@ Medicina Legalis
 - Dizer quem está na foto; se não houver foto da pessoa, dizer isso na tela.
 - Dar o crédito da imagem.
 - **Capa:** A imagem histórica principal, com o título.
+
+### Gravura de época (`gravura`)
+
+**Quando usar:** Histórias sem fotos livres, ou em que não convém mostrar as pessoas reais.
+
+- Desenhos a bico de pena em sépia, com poucos toques de cor, direto sobre o papel.
+- As bordas do desenho se fundem no papel: sem moldura e sem recorte.
+- O desenho aparece como tinta se espalhando, com zoom lento.
+- Conferir se a idade e a época das pessoas batem com a história.
+- Não mostrar a cena do crime nem as vítimas.
+- Avisar na tela que a ilustração foi gerada por IA.
+- **Capa:** O desenho mais forte da história, com o título por cima.
 
 ### Imagens de época (`imagens-de-epoca`)
 
@@ -201,6 +217,7 @@ Medicina Legalis
 | 32 | duas-pericias | azul | realista |
 | 33 | lapide-dos-oculos | pastel | historico |
 | 34 | receita-para-todos | verde | realista |
+| 35 | ele-confessou | pardo | gravura |
 
 ## Como escolher o estilo de um vídeo novo
 
