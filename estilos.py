@@ -203,6 +203,7 @@ VIDEOS = [
     (30, "auxilio-negado", "bonina", "realista"),
     (31, "rolo-de-papel", "pastel", "historico"),
     (32, "duas-pericias", "azul", "realista"),
+    (33, "lapide-dos-oculos", "pastel", "historico"),
 ]
 
 

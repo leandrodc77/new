@@ -61,7 +61,8 @@ Medicina Legalis
     ├── 29. licenca-paternidade: azul + realista
     ├── 30. auxilio-negado: bonina + realista
     ├── 31. rolo-de-papel: pastel + historico
-    └── 32. duas-pericias: azul + realista
+    ├── 32. duas-pericias: azul + realista
+    └── 33. lapide-dos-oculos: pastel + historico
 ```
 
 ## Raiz: o que nunca muda
@@ -197,6 +198,7 @@ Medicina Legalis
 | 30 | auxilio-negado | bonina | realista |
 | 31 | rolo-de-papel | pastel | historico |
 | 32 | duas-pericias | azul | realista |
+| 33 | lapide-dos-oculos | pastel | historico |
 
 ## Como escolher o estilo de um vídeo novo
 
